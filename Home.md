@@ -281,4 +281,3 @@ It’s impossible to use typescript optional "?" to define a variable or functio
     console.log(getName(worker)); // 'no worker'
 
 The above code snippet will print 'no worker' because our worker is not defined but with this abstraction type we’ve safely handled a missing object use case. So the "Optional" would be a little bit shorter and have the same result.
-
